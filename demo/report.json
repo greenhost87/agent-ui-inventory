@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "files": 1,
+  "interactions": [
+    {
+      "id": "2ffa0e513e57d9d83df2",
+      "file": "Profile.tsx",
+      "line": 3,
+      "column": 5,
+      "component": "input",
+      "interaction": "fill",
+      "attribute": "input",
+      "text": null
+    },
+    {
+      "id": "d4c4e114e3905c953472",
+      "file": "Profile.tsx",
+      "line": 4,
+      "column": 5,
+      "component": "button",
+      "interaction": "click",
+      "attribute": "onClick",
+      "text": "Save"
+    },
+    {
+      "id": "28cf957e88b037a9249b",
+      "file": "Profile.tsx",
+      "line": 5,
+      "column": 5,
+      "component": "a",
+      "interaction": "click",
+      "attribute": "href",
+      "text": "Help"
+    }
+  ]
+}

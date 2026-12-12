@@ -1,6 +1,37 @@
-# agent-ui-inventory
+<p align="center">
+  <img src=".github/readme-banner.png" alt="Agent UI Inventory scans TSX and JSX controls for interactions" width="100%">
+</p>
 
-Static interaction inventory for TSX and JSX. The scanner reads a project directory and writes one JSON document to stdout. It does not execute project code or evaluate visibility, permissions or application state.
+# Agent UI Inventory
+
+[![CI](https://github.com/greenhost87/agent-ui-inventory/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/greenhost87/agent-ui-inventory/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/greenhost87/agent-ui-inventory)](https://github.com/greenhost87/agent-ui-inventory/releases/latest)
+[![License](https://img.shields.io/github/license/greenhost87/agent-ui-inventory)](LICENSE)
+
+**Find UI interactions without running your application.**
+
+Agent UI Inventory scans TSX and JSX files. It writes one JSON report to stdout. Each record links an interaction to a file, line and column. The scanner does not evaluate visibility, permissions or application state.
+
+[Watch the 16-second demo](docs/media/inventory.mp4) · [Install a release](#install-a-release) · [View the JSON report](demo/report.json)
+
+## Example
+
+Run the scanner from the repository root after installation.
+
+```sh
+agent-ui-inventory demo/example
+```
+
+<a href="docs/media/inventory.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/inventory.png">
+    <img src="docs/media/inventory.gif" alt="The scanner finds one fill action and two clicks in Profile.tsx. Open the MP4 demo." width="100%">
+  </picture>
+</a>
+
+The [sample form](demo/example/Profile.tsx) has three interactions. The scanner finds the click on the Help link from its `href` attribute. The link needs no explicit event handler.
+
+[Watch the MP4](docs/media/inventory.mp4) · Made with [fframes](https://github.com/dmtrkovalenko/fframes)
 
 ## Install a release
 
