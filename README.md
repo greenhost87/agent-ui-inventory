@@ -31,7 +31,7 @@ agent-ui-inventory demo/example
 
 The [sample form](demo/example/Profile.tsx) has three interactions. The scanner finds the click on the Help link from its `href` attribute. The link needs no explicit event handler.
 
-[Watch the MP4](docs/media/inventory.mp4) · Made with [fframes](https://github.com/dmtrkovalenko/fframes)
+[Watch the MP4](docs/media/inventory.mp4) · [Render the demo with fframes](demo/README.md)
 
 ## Install a release
 
